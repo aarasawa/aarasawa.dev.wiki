@@ -1,6 +1,6 @@
-#Welcome to the Swampy wiki!
+# Welcome to the Swampy wiki!
 
-##This repository is supposed to be my personal website. 
+## This repository is supposed to be my personal website. 
 
 ### [~] Projects Page
 > Among other things, the general plan that I have for it right now is create the projects tab. Where users can browse through a carousel of projects that I have participated in developing. 
